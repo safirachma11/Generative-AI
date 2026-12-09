@@ -1,4 +1,3 @@
-# 10.4 VectorStoreIndex (Halaman 118-119)
 import os
 import sys
 from dotenv import load_dotenv

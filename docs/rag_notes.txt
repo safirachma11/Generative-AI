@@ -1,0 +1,3 @@
+﻿Retrieval-Augmented Generation (RAG) combines document retrieval with text generation.
+Chunking splits long documents into smaller pieces before embedding and indexing.
+Reranking re-scores retrieved chunks so the most relevant context appears first.

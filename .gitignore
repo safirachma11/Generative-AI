@@ -3,13 +3,15 @@
 venv/
 env/
 node_modules/
-embedding_cache.db
 
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # VS Code
 .vscode/
@@ -18,14 +20,32 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Optional: local env files
+# Local environment files and secrets
 .env
 .env.*
+!.env.example
+**/.streamlit/secrets.toml
 
 # CrewAI cache
 .crewai_cache/
 
 .kilo/
 **/chroma_db/
+**/chroma_db_*/
+**/eval_rag_db/
+**/hyde_db/
+**/multihop_db/
+**/rag_index/
+**/rag_index_*/
 **/lora_adapter/
 **/lora_output/
+
+# Local databases and generated indexes
+*.db
+*.sqlite
+*.sqlite3
+
+# Python build artifacts
+*.egg-info/
+build/
+dist/

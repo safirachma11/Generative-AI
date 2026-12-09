@@ -1,0 +1,1 @@
+Chunking membagi dokumen panjang menjadi potongan yang lebih kecil. Setiap potongan diubah menjadi embedding dan disimpan dalam vector database agar dapat dicari berdasarkan kemiripan makna.

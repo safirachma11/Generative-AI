@@ -1,0 +1,1 @@
+Retrieval-Augmented Generation (RAG) menggabungkan pencarian informasi dari dokumen dengan generasi jawaban oleh model bahasa. Retriever mencari potongan dokumen yang relevan, lalu generator menggunakan potongan tersebut sebagai konteks untuk menjawab.

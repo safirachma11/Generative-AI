@@ -18,7 +18,7 @@ The final answer only, no reasoning.
 </answer>"""
 
 resp = client.chat.completions.create(
-    model="openrouter/free",
+    model="openai/gpt-4o-mini",
     max_tokens=512,
     messages=[
         {"role": "system", "content": SYSTEM},

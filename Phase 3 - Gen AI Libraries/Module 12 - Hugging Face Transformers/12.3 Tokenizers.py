@@ -1,4 +1,3 @@
-# 12.3 Tokenizers (Halaman 137-138)
 import os
 import sys
 

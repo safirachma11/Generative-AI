@@ -15,7 +15,7 @@ print("Streaming respons...\n")
 # Memanggil API dengan mode stream=True
 response = client.chat.completions.create(
     model="openrouter/free",
-    max_tokens=512,
+    max_tokens=1024, # Diperbesar agar teks tidak terpotong
     messages=[{"role": "user", "content": "List 5 use cases for vector databases."}],
     stream=True,
     stream_options={"include_usage": True} # Agar kita bisa mendapatkan info token di akhir

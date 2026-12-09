@@ -12,7 +12,7 @@ client = OpenAI(
 
 stream = client.chat.completions.create(
     model="openrouter/free",
-    max_tokens=512,
+    max_tokens=1000,
     stream=True,
     messages=[
         {

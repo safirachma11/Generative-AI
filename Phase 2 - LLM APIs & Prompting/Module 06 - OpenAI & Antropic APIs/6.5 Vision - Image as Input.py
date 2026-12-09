@@ -14,7 +14,7 @@ client = OpenAI(
 # Option A: URL (fastest)
 def describe_image_url(url: str) -> str:
     response = client.chat.completions.create(
-        model="openrouter/free", 
+        model="openai/gpt-4o-mini", 
         max_tokens=512,
         messages=[{
             "role": "user",
@@ -44,7 +44,7 @@ def describe_image_file(path: str) -> str:
     media_type = f"image/{ext}"  # image/png, image/jpeg, image/webp, image/gif
 
     response = client.chat.completions.create(
-        model="openrouter/free",
+        model="openai/gpt-4o-mini",
         max_tokens=512,
         messages=[{
             "role": "user",

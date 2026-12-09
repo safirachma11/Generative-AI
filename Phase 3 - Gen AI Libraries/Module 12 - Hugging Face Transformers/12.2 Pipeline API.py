@@ -1,4 +1,3 @@
-# 12.2 The Pipeline API (Halaman 134-137)
 import os
 import sys
 

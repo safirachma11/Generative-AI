@@ -12,7 +12,7 @@ client = OpenAI(
 
 try:
     response = client.chat.completions.create(
-        model="openrouter/free",
+        model="openai/gpt-4o-mini",
         response_format={"type": "json_object"}, # enforces valid JSON
         messages=[
             {

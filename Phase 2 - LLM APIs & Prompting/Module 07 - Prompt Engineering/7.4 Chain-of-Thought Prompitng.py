@@ -34,7 +34,7 @@ for label, prompt in [
 ]:
     try:
         resp = client.chat.completions.create(
-            model="openrouter/free", # Menggunakan auto-router untuk model gratis
+            model="openai/gpt-4o-mini", # Menggunakan model gpt-4o-mini karena kuota free habis
             max_tokens=512,
             messages=[{"role": "user", "content": prompt}],
         )

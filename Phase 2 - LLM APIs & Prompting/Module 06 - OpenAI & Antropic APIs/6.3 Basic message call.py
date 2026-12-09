@@ -19,7 +19,7 @@ response = client.chat.completions.create(
             "content": "You are a concise technical assistant."
         },
         {
-            "role": "user",
+            "role": "user", 
             "content": "What is the difference between RAG and fine-tuning?"
         }
     ]

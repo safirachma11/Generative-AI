@@ -1,4 +1,3 @@
-# 10.6 Summary Index (Halaman 120-122)
 import os
 import sys
 from dotenv import load_dotenv

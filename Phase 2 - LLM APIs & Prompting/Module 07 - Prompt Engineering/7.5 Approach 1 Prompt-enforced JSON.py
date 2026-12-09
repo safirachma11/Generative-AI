@@ -29,7 +29,7 @@ texts = [
 def extract_company_info(text: str) -> dict:
     try:
         resp = client.chat.completions.create(
-            model="openrouter/free",
+            model="openai/gpt-4o-mini",
             max_tokens=256,
             messages=[
                 {"role": "system", "content": SYSTEM},

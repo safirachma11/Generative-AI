@@ -1,4 +1,3 @@
-# 9.7 Conversational Memory (Halaman 110-112)
 from langchain_core.chat_history import InMemoryChatMessageHistory
 from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder

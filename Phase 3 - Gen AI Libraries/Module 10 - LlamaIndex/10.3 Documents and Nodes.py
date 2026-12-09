@@ -1,4 +1,3 @@
-# 10.3 Documents and Nodes (Halaman 116-118)
 from llama_index.core import Document
 from llama_index.core.node_parser import SentenceSplitter
 from llama_index.core.schema import TextNode

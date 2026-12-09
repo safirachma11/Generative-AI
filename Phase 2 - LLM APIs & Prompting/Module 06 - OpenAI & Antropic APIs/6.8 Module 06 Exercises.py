@@ -18,7 +18,7 @@ def retry_on_rate_limit(
     messages,
     max_retries=5,
     system="",
-    max_tokens=512
+    max_tokens=1000
 ):
     """
     Retry an API call when RateLimitError occurs using OpenRouter/OpenAI.

@@ -1,4 +1,3 @@
-# 11.2 ChromaDB (Halaman 125-128)
 import os
 import sys
 from dotenv import load_dotenv
