@@ -8,7 +8,6 @@ from typing import Any, Optional
 import chromadb
 from dotenv import load_dotenv
 from fastapi import APIRouter, FastAPI, HTTPException, Request
-from fastapi.routing import APIRoute
 from openai import AsyncOpenAI
 from pydantic import BaseModel, Field
 
@@ -257,5 +256,5 @@ async def _lifespan(app: FastAPI):
 if __name__ == "__main__":
     app = FastAPI(lifespan=_lifespan)
     app.include_router(router, prefix="/v1")
-    routes = [r.path for r in app.routes if isinstance(r, APIRoute)]
+    routes = sorted(app.openapi()["paths"])
     print("RAG routes registered:", routes)

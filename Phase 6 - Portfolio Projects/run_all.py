@@ -7,9 +7,9 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 SCRIPTS = [
-    ("P01 Research Assistant (UI: http://localhost:8501)", BASE_DIR / "p01_research_assistant" / "run.py"),
-    ("P02 Autonomous Agent   (UI: http://localhost:8502 | API: http://127.0.0.1:8001)", BASE_DIR / "p02_autonomous_agent" / "run.py"),
-    ("P03 Content Studio     (UI: http://localhost:8503 | API: http://127.0.0.1:8002)", BASE_DIR / "p03_content_studio" / "run.py"),
+    ("P01 Research Assistant (UI: http://localhost:8501)", BASE_DIR / "P01 Research Assistant" / "run.py"),
+    ("P02 Autonomous Agent   (UI: http://localhost:8502 | API: http://127.0.0.1:8001)", BASE_DIR / "P02 Autonomous Agent" / "run.py"),
+    ("P03 Content Studio     (UI: http://localhost:8503 | API: http://127.0.0.1:8002)", BASE_DIR / "P03 Content Studio" / "run.py"),
 ]
 
 
@@ -22,26 +22,26 @@ def main() -> int:
     try:
         for label, script in SCRIPTS:
             print(f"-> Memulai {label}")
-            p = subprocess.Popen([sys.executable, str(script)], cwd=str(script.parent))
-            procs.append(p)
+            proc = subprocess.Popen([sys.executable, str(script)], cwd=str(script.parent))
+            procs.append(proc)
             time.sleep(1)
 
         print("\nSemua layanan sedang berjalan. Tekan Ctrl+C untuk menghentikan semua.")
         while True:
-            if all(p.poll() is not None for p in procs):
+            if all(proc.poll() is not None for proc in procs):
                 break
             time.sleep(1)
     except KeyboardInterrupt:
         print("\nMenghentikan semua layanan Phase 6...")
     finally:
-        for p in procs:
-            if p.poll() is None:
-                p.terminate()
-        for p in procs:
+        for proc in procs:
+            if proc.poll() is None:
+                proc.terminate()
+        for proc in procs:
             try:
-                p.wait(timeout=5)
+                proc.wait(timeout=5)
             except subprocess.TimeoutExpired:
-                p.kill()
+                proc.kill()
     return 0
 
 
